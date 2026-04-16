@@ -1,0 +1,7 @@
+{
+  "best_model_for_task2": "03_task2_unfrozen",
+  "best_task2_test_acc": 0.8893,
+  "second_dataset": "FashionMNIST",
+  "saved_state_after_task1": "./runs_mnist_transfer/after_task1.pt",
+  "freeze_first_blocks": 1
+}
